@@ -4,9 +4,10 @@
 <tr>
 <td width="60%">
 
-I'm a **Senior Software Engineer** crafting scalable, cloud-native, and AI-driven systems. I turn complex problems into elegant solutions, bridging the gap between backend services and modern web applications.
+I'm Hélio Lúcio, a **Senior Software Engineer** who builds scalable, reliable, and well-designed systems.
 
-I've shipped applications that impact **thousands of users**, optimized systems to be significantly faster, and architected solutions on AWS.
+I focus on turning complex challenges into clean architectures — connecting backend services, modern web apps, and cloud infrastructure.
+My work blends engineering discipline, automation, and a drive to deliver software that’s both efficient and meaningful.
 
 </td>
 <td width="40%" align="center">
@@ -30,7 +31,8 @@ I've shipped applications that impact **thousands of users**, optimized systems 
 </td>
 <td width="60%">
 
-I love building things that matter. Whether it's crafting production-ready AI applications, designing scalable architectures, or contributing to open-source projects — I'm always learning and pushing boundaries.
+I’m driven by the challenge of building robust systems that make a difference.
+Whether it’s architecting reliable backends, improving performance at scale, or refining developer experience — I focus on **engineering that delivers real impact**.
 
 * 🔧 **Backend Craft** — Writing clean, maintainable code in Python, TypeScript, and Go
 * ☁️ **Cloud Architecture** — Designing serverless, event-driven systems on AWS and Azure
